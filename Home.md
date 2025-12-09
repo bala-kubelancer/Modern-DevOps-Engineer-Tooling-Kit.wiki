@@ -18,6 +18,15 @@ Browse all tooling pages below:
 
 ## 📘 Tool Categories
 
+### 🔹 AI
+→ [[AI Tools]]
+
+### 🔹 AIOPS Tools
+→ [[AIOps Tools]]
+
+### 🔹 MLOPS Tools
+→ [[MLOps Tools]]
+
 ### 🔹 Kubernetes
 → [[Kubernetes Tools]]
 
