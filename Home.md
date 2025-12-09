@@ -1,28 +1,70 @@
-# DevOps, Cloud, AI, AIOps & MLOps Engineering – Tooling Wiki
+# DevOps, Cloud, Kubernetes, AI – Tooling Wiki
 
-Welcome to the official documentation of all tools required for:
+Welcome to the **Kubelancer DevOps & Cloud Engineering Tooling Wiki**.
+
+This documentation includes the complete set of tools required for:
 
 - DevOps Engineers  
 - Cloud & Platform Engineers  
-- Kubernetes Specialists  
-- SREs  
-- AI-Powered DevOps Teams  
-- AIOps & MLOps Engineers  
+- SRE / Reliability Engineers  
+- Kubernetes Engineers  
+- CI/CD Engineers  
+- DevSecOps Engineers  
+- Architects  
 
-This wiki is divided into the following pages:
-
----
-
-## 📘 Tooling Categories (Click to Open)
-
-### ➤ [[AI Tools]]
-### ➤ [[AIOps Tools]]
-### ➤ [[MLOps Tools]]
-### ➤ [[DevOps Tools]]
-### ➤ [[Cloud Tools]]
-### ➤ [[Kubernetes Tools]]
-### ➤ [[Security Tools]]
+Browse all tooling pages below:
 
 ---
 
-This Wiki acts as a unified reference for your engineering teams.
+## 📘 Tool Categories
+
+### 🔹 Kubernetes
+→ [[Kubernetes Tools]]
+
+### 🔹 Cloud Provider CLIs
+→ [[Cloud Tools]]
+
+### 🔹 Containers & Image Tools
+→ [[Container Tools]]
+
+### 🔹 GitOps, CI/CD & Automation
+→ [[GitOps Automation Tools]]
+
+### 🔹 Observability & Logging
+→ [[Observability Tools]]
+
+### 🔹 Networking & Troubleshooting
+→ [[Networking Tools]]
+
+### 🔹 Security & DevSecOps
+→ [[Security Tools]]
+
+### 🔹 Databases & CLI Clients
+→ [[Database Tools]]
+
+### 🔹 Messaging & Streaming
+→ [[Messaging Tools]]
+
+### 🔹 Productivity Tools
+→ [[Productivity Tools]]
+
+### 🔹 Secrets & Key Management
+→ [[Secrets Tools]]
+
+### 🔹 Virtualization & Infrastructure
+→ [[Virtualization Tools]]
+
+### 🔹 Testing / Load / API Tools
+→ [[Testing Tools]]
+
+---
+
+## 📌 How to Use This Wiki
+
+Each page contains:
+
+- Tool name  
+- Official installation URL  
+- Categorized documentation  
+
+---
