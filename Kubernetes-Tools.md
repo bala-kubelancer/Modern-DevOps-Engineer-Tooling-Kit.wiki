@@ -4,6 +4,7 @@
 |------|------------------|
 | kubectl | https://kubernetes.io/docs/tasks/tools/ |
 | kubectx | https://github.com/ahmetb/kubectx |
+| eksctl | https://github.com/eksctl-io/eksctl/releases |
 | kubens | https://github.com/ahmetb/kubectx |
 | k9s | https://k9scli.io/ |
 | eks-node-viewer | https://github.com/awslabs/eks-node-viewer |
